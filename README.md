@@ -15,7 +15,7 @@
 - 🎓 Actuellement en **Bachelor Cybersécurité** à **Guardia CS**
 - 🌱 J'apprends : **Développement web, Réseau**
 - 🎯 Objectif : **Devenir Pentester → Ingénieur Cyber → RSSI**
-- 🔍 Je cherche : **Stage de 3 mois à partir de Mai 2027**
+- 🔍 Je cherche : **Stage de 3 mois à partir du 10 Mai 2027**
 - 🌍 Langues : Français [Natif] · Anglais [C1]
 
 ---
